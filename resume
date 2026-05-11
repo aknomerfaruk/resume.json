@@ -1,0 +1,140 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+  "basics": {
+    "name": "Ömer Faruk Akın",
+    "label": "Senior Full-Stack Developer",
+    "email": "omerfaruk_akin@hotmail.com",
+    "phone": "+90 552 851 8149",
+    "url": "https://github.com/aknomerfaruk",
+    "summary": "Senior Full-Stack Developer with 6+ years of experience designing and delivering enterprise-grade web applications for healthcare, insurance, and communication domains. Specialized in building scalable Java/Spring microservices and Angular front ends, with a strong record of shipping real-time messaging, video-call, and appointment-management platforms. Comfortable owning the full delivery lifecycle — from architecture and PostgreSQL data modeling to Docker/Kubernetes deployment — and partnering directly with enterprise clients to deliver Ministry of Health integrations and custom insurance-sector solutions.",
+    "location": {
+      "city": "Istanbul",
+      "countryCode": "TR",
+      "region": "Türkiye"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "aknomerfaruk",
+        "url": "https://www.linkedin.com/in/aknomerfaruk"
+      },
+      {
+        "network": "GitHub",
+        "username": "aknomerfaruk",
+        "url": "https://github.com/aknomerfaruk"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Ortus Yazılım",
+      "position": "Full-Stack Developer",
+      "location": "Istanbul, Türkiye",
+      "startDate": "2020-07",
+      "endDate": "",
+      "summary": "Full-stack engineer on a healthcare-focused software platform serving hospitals, clinics, and insurance companies. Owns features end-to-end across Java/Spring backends, Angular front ends, and Kubernetes-based deployments.",
+      "highlights": [
+        "Designed and implemented an in-house chatbot and real-time messaging platform with integrated video calls, file uploads, and analytics reporting, adopted by multiple healthcare clients.",
+        "Built an end-to-end appointment-scheduling system serving hospital and clinic workflows, including patient flow, clinician availability, and reminder logic.",
+        "Developed reporting and notification microservices in Java/Spring exposing REST APIs consumed by Angular front ends and external systems.",
+        "Delivered Ministry of Health (Sağlık Bakanlığı) integrations to ensure regulatory compliance for healthcare customers.",
+        "Tailored the core platform with custom modules, workflows, and third-party API integrations for insurance-company clients.",
+        "Provisioned and operated Docker and Kubernetes environments across multiple client deployments, standardizing release and rollback workflows."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Üsküdar University",
+      "url": "https://uskudar.edu.tr",
+      "area": "Computer Engineering (30% English-medium program)",
+      "studyType": "Bachelor of Science",
+      "startDate": "2016",
+      "endDate": "2020",
+      "score": "Full Merit Scholarship (100%)"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Programming Languages",
+      "keywords": ["Java", "JavaScript", "TypeScript", "HTML", "CSS"]
+    },
+    {
+      "name": "Backend",
+      "keywords": ["Spring", "Spring Boot", "REST APIs", "Microservices", "Node.js"]
+    },
+    {
+      "name": "Frontend",
+      "keywords": ["Angular"]
+    },
+    {
+      "name": "Databases",
+      "keywords": ["PostgreSQL"]
+    },
+    {
+      "name": "DevOps & Cloud",
+      "keywords": ["Docker", "Kubernetes", "CI/CD"]
+    },
+    {
+      "name": "Integrations",
+      "keywords": ["Third-party API integration", "Ministry of Health (Sağlık Bakanlığı) integrations", "Insurance-sector integrations"]
+    }
+  ],
+  "languages": [
+    {
+      "language": "Turkish",
+      "fluency": "Native"
+    },
+    {
+      "language": "English",
+      "fluency": "Advanced (C1)"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Health Information Management System",
+      "description": "End-to-end hospital information management platform combining patient records, appointments, reporting, and Ministry of Health integrations.",
+      "keywords": ["Java", "Spring", "Angular", "PostgreSQL", "Healthcare"],
+      "roles": ["Full-Stack Developer"],
+      "entity": "Ortus Yazılım",
+      "type": "application"
+    },
+    {
+      "name": "Chatbot & Real-Time Messaging Platform",
+      "description": "Real-time messaging system featuring chatbot flows, video calls, file uploads, and usage analytics for healthcare communication.",
+      "keywords": ["Java", "Spring", "Angular", "WebRTC", "Real-time"],
+      "roles": ["Full-Stack Developer"],
+      "entity": "Ortus Yazılım",
+      "type": "application"
+    },
+    {
+      "name": "Appointment Scheduling System",
+      "description": "Appointment booking and management module for clinics and hospitals, integrated with notification and reporting services.",
+      "keywords": ["Java", "Spring", "Angular", "PostgreSQL"],
+      "roles": ["Full-Stack Developer"],
+      "entity": "Ortus Yazılım",
+      "type": "application"
+    },
+    {
+      "name": "Reporting Microservice",
+      "description": "Domain-agnostic reporting microservice generating operational and clinical reports consumed via REST APIs.",
+      "keywords": ["Java", "Spring Boot", "Microservices", "REST"],
+      "roles": ["Backend Developer"],
+      "entity": "Ortus Yazılım",
+      "type": "service"
+    },
+    {
+      "name": "Notification Microservice",
+      "description": "Multi-channel notification microservice (SMS / email / in-app) used across the company's product suite.",
+      "keywords": ["Java", "Spring Boot", "Microservices", "Messaging"],
+      "roles": ["Backend Developer"],
+      "entity": "Ortus Yazılım",
+      "type": "service"
+    }
+  ],
+  "meta": {
+    "canonical": "https://raw.githubusercontent.com/jsonresume/resume-schema/master/resume.json",
+    "version": "v1.0.0",
+    "lastModified": "2026-05-11"
+  }
+}
